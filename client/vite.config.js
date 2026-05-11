@@ -6,7 +6,7 @@ export default defineConfig({
   server: {
     allowedHosts: [
       "landed-pronounce-mardi.ngrok-free.dev"
-    ]
+    ],
     port: 5173,
     proxy: {
       "/api": {
